@@ -1,0 +1,6 @@
+ticker,company_name,sector,exchange,currency
+AAPL,Apple Inc,Technology,NASDAQ,USD
+MSFT,Microsoft Corporation,Technology,NASDAQ,USD
+GOOGL,Alphabet Inc,Technology,NASDAQ,USD
+JPM,JPMorgan Chase,Financials,NYSE,USD
+TSLA,Tesla Inc,Consumer Cyclical,NASDAQ,USD

@@ -1,0 +1,52 @@
+# --- Core Data Processing ---
+polars>=1.0.0
+pandas>=2.0.0
+
+# --- Data Ingestion ---
+yfinance>=0.2.40
+requests>=2.31.0
+
+# --- Storage ---
+deltalake>=0.17.0
+pyarrow>=15.0.0
+
+# --- Analytics ---
+duckdb>=1.0.0
+
+# --- Data Quality ---
+great-expectations>=0.18.0
+
+# --- Orchestration ---
+dagster>=1.7.0
+dagster-webserver>=1.7.0
+
+# --- Dashboard ---
+streamlit>=1.35.0
+plotly>=5.20.0
+
+# --- API Layer ---
+fastapi>=0.111.0
+uvicorn>=0.29.0
+
+# --- ML & Experiment Tracking ---
+scikit-learn>=1.4.0
+mlflow>=2.13.0
+
+# --- NLP & Embeddings ---
+transformers>=4.40.0
+sentence-transformers>=3.0.0
+torch>=2.2.0
+
+# --- Vector Store ---
+chromadb>=0.5.0
+
+# --- LLM ---
+anthropic>=0.28.0
+
+# --- Notebooks ---
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# --- Utilities ---
+python-dotenv>=1.0.0
+pytest>=8.2.0
