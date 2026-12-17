@@ -14,6 +14,7 @@ INTERMEDIATE_DIR = DATA_DIR / "intermediate"
 MARTS_DIR = DATA_DIR / "marts"
 
 STG_PRICES_PATH = STAGING_DIR / "stg_prices.parquet"
+INT_DAILY_METRICS_PATH = INTERMEDIATE_DIR / "int_daily_metrics.parquet"
 
 SEEDS_DIR = PROJECT_ROOT / "seeds"
 DIM_TICKER_PATH = SEEDS_DIR / "dim_ticker.csv"
