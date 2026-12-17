@@ -13,6 +13,7 @@ STAGING_DIR = DATA_DIR / "staging"
 INTERMEDIATE_DIR = DATA_DIR / "intermediate"
 MARTS_DIR = DATA_DIR / "marts"
 
+STG_PRICES_PATH = STAGING_DIR / "stg_prices.parquet"
 
 SEEDS_DIR = PROJECT_ROOT / "seeds"
 DIM_TICKER_PATH = SEEDS_DIR / "dim_ticker.csv"
