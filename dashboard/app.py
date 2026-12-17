@@ -1,5 +1,3 @@
-"""Serve the MarketPulse daily fact mart in Streamlit."""
-
 import plotly.graph_objects as go
 import polars as pl
 import streamlit as st
@@ -76,8 +74,8 @@ def build_history_chart(history: pl.DataFrame, currency: str) -> go.Figure:
 
 
 def show_dashboard() -> None:
-    st.set_page_config(page_title="MarketPulse", layout="wide")
-    st.title("MarketPulse")
+    st.set_page_config(page_title="M3G", layout="wide")
+    st.title("M3G")
 
     if not FACT_DAILY_PATH.is_file():
         st.error("The daily fact file is missing. Run `python -m pipelines.assets.marts` first.")

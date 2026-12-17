@@ -1,6 +1,5 @@
-# MarketPulse
-
-MarketPulse is a batch ELT project built around daily stock prices. Ingestion lands a copy of the yfinance daily response in monthly Parquet files so later steps can rerun from a local checkpoint.
+# M3G
+This is a batch ELT practice project built around daily stock prices. Ingestion lands a copy of the yfinance daily response in monthly Parquet files so later steps can rerun from a local checkpoint.
 
 ## Phase 1 — Raw ingestion
 
